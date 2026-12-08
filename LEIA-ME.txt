@@ -1,0 +1,24 @@
+PIXELPRO — MODELO COMERCIAL BLACKZONE
+
+ARQUIVOS
+- index.html: site completo e responsivo.
+
+PERSONALIZAÇÃO
+1. Abra index.html em um editor de texto/código.
+2. Procure o objeto CONFIG perto do final do arquivo.
+3. Altere nome, WhatsApp, endereço, horários, mapa, serviços, preços e equipe.
+4. Substitua as URLs das fotos por imagens autorizadas do cliente.
+5. Confira todos os dados e links antes de publicar.
+6. Remova a faixa de modelo demonstrativo apenas quando o cliente aprovar e os dados fictícios tiverem sido substituídos.
+
+WHATSAPP
+Preencha CONFIG.whatsapp com DDI + DDD + número, somente dígitos.
+Exemplo de formato: 5561999999999 (não use esse número como contato real).
+
+PUBLICAÇÃO
+Envie a pasta contendo index.html para um serviço de hospedagem estática como Netlify Drop.
+O endereço gratuito será um subdomínio da plataforma. Domínio próprio pode ter custo.
+
+IMPORTANTE
+Este é um modelo demonstrativo. Nomes, equipe, endereço, horários e preços são fictícios.
+Não publique avaliações ou dados inventados como reais. Use apenas fotos com direito de uso.
