@@ -1,0 +1,17 @@
+PROJETO PIXELPRO — TECHFIX
+
+Este é um site demonstrativo fictício criado para o portfólio da PixelPro.
+
+ARQUIVOS
+- index.html: página completa do site.
+
+ANTES DE USAR COM UM CLIENTE
+1. Troque nome, logotipo, cores e textos pela identidade aprovada pelo cliente.
+2. Substitua preços, serviços, horários e endereço por informações verdadeiras.
+3. Configure o link e o número de WhatsApp reais.
+4. Inclua fotos próprias do cliente ou imagens licenciadas/autorizadas.
+5. Remova o aviso de projeto demonstrativo somente quando todo o conteúdo fictício tiver sido substituído.
+6. Teste todos os links em celular e computador.
+
+IMPORTANTE
+O botão de contato está propositalmente desativado como contato real. Não divulgue este projeto como se fosse um estabelecimento existente.
